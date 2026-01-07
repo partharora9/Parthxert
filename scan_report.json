@@ -1,0 +1,53 @@
+{
+    "osint": {
+        "whois": "{\n  \"domain_name\": \"GOOGLE.COM\",\n  \"registrar\": \"MarkMonitor, Inc.\",\n  \"registrar_url\": \"http://www.markmonitor.com\",\n  \"reseller\": null,\n  \"whois_server\": \"whois.markmonitor.com\",\n  \"referral_url\": null,\n  \"updated_date\": [\n    \"2019-09-09 15:39:04+00:00\",\n    \"2024-08-02 02:17:33+00:00\"\n  ],\n  \"creation_date\": [\n    \"1997-09-15 04:00:00+00:00\",\n    \"1997-09-15 07:00:00+00:00\"\n  ],\n  \"expiration_date\": [\n    \"2028-09-14 04:00:00+00:00\",\n    \"2028-09-13 07:00:00+00:00\"\n  ],\n  \"name_servers\": [\n    \"NS1.GOOGLE.COM\",\n    \"NS2.GOOGLE.COM\",\n    \"NS3.GOOGLE.COM\",\n    \"NS4.GOOGLE.COM\"\n  ],\n  \"status\": [\n    \"clientDeleteProhibited https://icann.org/epp#clientDeleteProhibited\",\n    \"clientTransferProhibited https://icann.org/epp#clientTransferProhibited\",\n    \"clientUpdateProhibited https://icann.org/epp#clientUpdateProhibited\",\n    \"serverDeleteProhibited https://icann.org/epp#serverDeleteProhibited\",\n    \"serverTransferProhibited https://icann.org/epp#serverTransferProhibited\",\n    \"serverUpdateProhibited https://icann.org/epp#serverUpdateProhibited\",\n    \"clientUpdateProhibited (https://www.icann.org/epp#clientUpdateProhibited)\",\n    \"clientTransferProhibited (https://www.icann.org/epp#clientTransferProhibited)\",\n    \"clientDeleteProhibited (https://www.icann.org/epp#clientDeleteProhibited)\",\n    \"serverUpdateProhibited (https://www.icann.org/epp#serverUpdateProhibited)\",\n    \"serverTransferProhibited (https://www.icann.org/epp#serverTransferProhibited)\",\n    \"serverDeleteProhibited (https://www.icann.org/epp#serverDeleteProhibited)\"\n  ],\n  \"emails\": [\n    \"abusecomplaints@markmonitor.com\",\n    \"whoisrequest@markmonitor.com\"\n  ],\n  \"dnssec\": \"unsigned\",\n  \"name\": null,\n  \"org\": \"Google LLC\",\n  \"address\": null,\n  \"city\": null,\n  \"state\": null,\n  \"registrant_postal_code\": null,\n  \"country\": \"US\",\n  \"tech_name\": null,\n  \"tech_org\": null,\n  \"admin_name\": null,\n  \"admin_org\": null\n}",
+        "dns_records": {
+            "A": [
+                "142.250.182.110"
+            ],
+            "MX": [
+                "10 smtp.google.com."
+            ],
+            "NS": [
+                "ns1.google.com.",
+                "ns2.google.com.",
+                "ns3.google.com.",
+                "ns4.google.com."
+            ]
+        },
+        "subdomains": [],
+        "tech_stack": [],
+        "waf": "Not detected"
+    },
+    "recon": {
+        "timestamp": "2026-01-07 19:19:16.791769",
+        "open_ports": [
+            80,
+            443
+        ],
+        "target": "google.com"
+    },
+    "web": {
+        "url": "http://google.com",
+        "missing_headers": [
+            "Content-Security-Policy",
+            "X-Content-Type-Options",
+            "Strict-Transport-Security"
+        ],
+        "server_info": "gws"
+    },
+    "wordpress": {
+        "is_wordpress": false,
+        "version": null,
+        "users": [],
+        "themes": [],
+        "plugins": []
+    },
+    "vulns": {
+        "sqli": [],
+        "xss": [],
+        "lfi": [],
+        "open_dirs": []
+    },
+    "admins": []
+}
